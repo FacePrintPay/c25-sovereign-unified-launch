@@ -1,7 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "",
-  "outputDirectory": ".",
-  "cleanUrls": true,
-  "trailingSlash": false
+  "name": "lunar27",
+  "public": true,
+  "cleanUrls": true
 }

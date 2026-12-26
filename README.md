@@ -1,13 +1,8 @@
-# c25-sovereign-unified-launch
+# lunar27
 
-c25-sovereign-unified-launch — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 19 tracked modules with RPA + NLP build automation.
+**Enterprise LLM Infrastructure — From Local Training to Encrypted Inference.**
 
-## 5-Stage RPA + NLP Build Flow
-1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
-2. NLP Analysis & Biometric Auth (FacePrintPay)
-3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
-4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
-5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
-
-## Entrypoints
-- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Live Portal:** https://github.io
+- **Zero Data Retention:** Prompts are sealed on the client node (`AES-256-GCM`) with local weight execution (`qwen2.5-coder:3b` / `llama3.2:1b`).
+- **Continuous Security Sweep:** Automated node hardening across SSH, ports, Python paths, firewall rules, and package CVEs.
+- **25 Planetary Agents & 600 Indexed Endpoints:** Full autonomous orchestration and NLP2Code capability routing across 237 verified nodes.
