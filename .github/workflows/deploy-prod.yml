@@ -74,10 +74,21 @@ jobs:
         with:
           enablement: true
 
+        - name: Resolve Pages artifact path
+          id: pages_dir
+          shell: bash
+          run: |
+            for dir in dist build out _site; do
+              if [ -d "$dir" ] && [ -n "$(ls -A "$dir" 2>/dev/null)" ]; then
+                echo "path=$dir" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+            done
+            echo "path=." >> "$GITHUB_OUTPUT"
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '_site'
+          path: ${{ steps.pages_dir.outputs.path }}
 
   deploy:
     environment:
